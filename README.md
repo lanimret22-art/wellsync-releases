@@ -6,13 +6,15 @@ Official public download repository for the **WellSync** Android companion app w
 - **Full Release History:** [CHANGELOG.md](./CHANGELOG.md)
 - **Requirements:** Android 8.0+ (API 26) &middot; Universal ABI &middot; Google Health Connect *(built-in on Android 14+, or free from Google Play on Android 8–13)*
 
-> **Privacy & Security:** This repository contains **only** signed Android APKs, `SHA256SUMS.txt` verification checksums, and public release notes — no source code, no server credentials, and no personal health data. All releases (`v1.2.2+`) are signed with a persistent release key so future updates install cleanly in place without losing your login or Health Connect permissions.
+> **Temporary Beta Installation:** Direct APK sideloading is **temporary while WellSync is in beta**, until we publish the app to the **Google Play Store**. Once WellSync is live on Google Play, you will be able to install and update normally from the Play Store.
+>
+> **Privacy & Security:** This repository contains **only** signed Android APKs, `SHA256SUMS.txt` verification checksums, and public release notes — no source code, no server credentials, and no personal health data. All signed releases upgrade cleanly in place without losing your login or Health Connect permissions.
 
 ---
 
-## Quick Overview: How Sideloading Works
+## Quick Overview: How Sideloading Works (Temporary During Beta)
 
-Because WellSync is distributed directly as a signed APK rather than through the Google Play Store, Android requires a quick one-time permission allowing your browser (or file manager) to install apps:
+While WellSync is in beta (prior to Google Play Store release), it is distributed directly as a signed APK. Because it is installed outside the Play Store for now, Android requires a quick one-time permission allowing your browser (or file manager) to install apps:
 
 1. Open **[Releases → Latest](https://github.com/lanimret22-art/wellsync-releases/releases/latest)** on your Android phone.
 2. Under **Assets**, tap **`WellSync-vX.Y.Z.apk`** to download it.

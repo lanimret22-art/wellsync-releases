@@ -14,8 +14,12 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Nutritional Trends & Breakdown Graphs:** Added 4 interactive daily nutrition graphs below the Food Log on **Food Log & Nutrition Lookup** — Daily Calories (with rolling 7D average), Daily Fats & Saturated Fat, Daily Cholesterol (with 300 mg reference line), and FODMAP & Dietary Conflict exposure.
 - **Combined Meds & Supps + Med Intel:** Merged **Med Intel** directly below your regimen list inside **Meds & Supps**, and added a **Risky & Relevant Med Intel Alerts** flag section inside the top Safety Screen card so clicking any active FDA recall, boxed warning, or safety study jumps directly to and expands its full details below.
 - **Mobile Client Update Alert Banner:** Added a top-of-screen pop-up notification inside the Android companion app whenever a newer signed WellSync APK is published, with a direct download link and per-version dismiss.
+- **Live "Updating…" indicators:** Dynamic dashboard sections (Highlighted Stats, AI Health Insights, Medication Watchlist, Recommendations, Tracked Vitals, Journal Highlights, and Nutrition Trends) now show a subtle pulsing **Updating…** pill while fresh data loads in the background.
 
 ### Improved
+- **Plain-English data tags & chart labels:** Replaced raw internal tags (like `missing_vitals`, `partial_sync`, `missing_stages`) with friendly descriptions (*No overnight vitals*, *Partial data*, *Stages unavailable*), and replaced statistical shorthand (`n=6`, `r_s=`, `t-2d..t0`, `±14d`) with everyday labels (*6 readings*, *14 days before vs. after*, *Moderate link*).
+- **Navigation order:** Moved **Recommendations** right after **Journal & Effects**, and moved **Labs & Tests** to the end of both desktop and mobile navigation menus.
+- **Med Intel dismissals & High-Concern Safety Screen:** Added quick **Dismiss** buttons to all Med Intel alerts (recalls, dosage checks, interactions, FDA boxed warnings, and studies), and limited top Safety Screen banners strictly to **High Concern** alerts with a jump link to Med Intel for lower-concern items.
 - **Renamed Food tab:** Updated **Food & Diet** to **Food Log & Nutrition Lookup** across navigation, mobile drawer, tour, and guides.
 - **Persistent active tab on refresh:** Refreshing the page or pulling to refresh now keeps you on the tab you were viewing instead of jumping back to Overview.
 - **Instant load with zero layout shift:** Displays your last rendered stats and insights immediately while fresh data syncs in the background.
@@ -29,6 +33,8 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Consolidated Med Intel priority view:** Unified FDA Recalls, Dosage Checks, Interactions, Medication Profiles, and Peer-Reviewed Studies into a single expandable list with compact 2-line previews sorted by highest risk and relevance first.
 
 ### Fixed
+- **Overnight Sleep Stages & Heart Rate chart (formerly Epoch Vitals Timeline):** Rebuilt into a clean 4-lane sleep stage hypnogram (*Awake / REM / Light / Deep*) with proportional stage bars, interactive hover tooltips, optional heart rate overlay, and evenly spaced non-overlapping clock labels.
+- **Overview AI badge text:** Removed the misleading `Local Analytics (Set GEMINI_API_KEY)` developer label when showing baseline summaries during refresh cooldowns, displaying **WellSync Summary** instead.
 - **Eliminated random `429` errors on Recommendations and AI views:** Automatic page/tab loads now gracefully serve the latest cached analysis or statistical baseline during cooldowns instead of showing an error screen, with a 15-minute cooldown preventing fallback retry storms.
 - **Customize modal scrolling:** Removed nested scroll containers so all Overview Highlighted Stats and all 17 Wellness Check-In options scroll smoothly on phones and desktop.
 

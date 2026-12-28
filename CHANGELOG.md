@@ -1,0 +1,82 @@
+# WellSync Changelog
+
+All notable changes to the **WellSync** Android companion app and web dashboard are documented here.
+
+> **Security & Privacy Note:** Public releases contain signed Android APKs, SHA-256 checksums, and user-facing release notes only — no source code, credentials, or personal health data.
+
+---
+
+## [Dashboard & Web Updates — Dec 28, 2026]
+*(Delivered automatically to all web & Android app users — no APK update required)*
+
+### Improved
+- **Persistent active tab on refresh:** Refreshing the page or pulling to refresh now keeps you on the tab you were viewing instead of jumping back to Overview.
+- **Instant load with zero layout shift:** Displays your last rendered stats and insights immediately while fresh data syncs in the background.
+- **Cleaner mobile header:** Tab name now sits cleanly next to the hamburger menu on the left, with the WellSync mark and wordmark aligned on the right.
+- **Minimized logs with 10-row paging:** All logged tables (Sleep Sessions, Vitals Readings, Clinical Labs, Food Log, Protocol History, Check-In History, and Ingest Batches) start collapsed by default and display the latest 10 entries with **Show 10 More / Show All** controls.
+- **Streamlined data entry:** Moved manual Clinical Test Result entry and Medication/Supplement entry (plus bottle label scanning) under **Ingest & Auto-Sync**, with direct quick-add links on **Labs & Tests** and **Meds & Supps**.
+- **Journal & Effects upgrades:**
+  - Added a 4-card **Journal Highlights** strip at the top.
+  - Added interactive **Check-In Metrics Trend Graphs** for every logged symptom and wellness metric (core + custom).
+  - Kept medication logging exclusively in **Meds & Supps** (Journal protocol anchors focus on Supplements, Diet, and Lifestyle).
+- **Consolidated Med Intel priority view:** Unified FDA Recalls, Dosage Checks, Interactions, Medication Profiles, and Peer-Reviewed Studies into a single expandable list with compact 2-line previews sorted by highest risk and relevance first.
+
+### Fixed
+- **Eliminated random `429` errors on Recommendations and AI views:** Automatic page/tab loads now gracefully serve the latest cached analysis or statistical baseline during cooldowns instead of showing an error screen, with a 15-minute cooldown preventing fallback retry storms.
+- **Customize modal scrolling:** Removed nested scroll containers so all Overview Highlighted Stats and all 17 Wellness Check-In options scroll smoothly on phones and desktop.
+
+---
+
+## [v1.2.3] — 2026-12-27
+### Fixed
+- **Android Food Journal (and Lab / Label) camera capture:** Switched to Android's native `TakePicture` contract with proper runtime `CAMERA` permission handoff and Android 11+ `<queries>` camera visibility so tapping **Take Photo (Camera)** opens the system camera reliably on Android 11–15 devices.
+- **Mobile Highlighted Stats overlap:** Stacked card titles above status badges on narrow screens so long pills (e.g., Blood Pressure stage, Out-of-Range Labs, Steps) never overlap card headings.
+- **Two-row mobile top bar:** Switched to the compact WellSync mark-only icon on phones to prevent page title truncation.
+
+### Added
+- **Dynamic Overview Highlighted Stats:** Automatically surfaces up to 6 stat cards based on what data you actually sync (Sleep, Sleep Score & HRV, Blood Pressure, Steps, Heart Rate, Weight, Blood Glucose, SpO₂, Wellness Check-In, Daily Nutrition, Clinical Labs, Active Regimen), with the option to pin up to 6 favorites in **Settings → Customize…** while remaining slots auto-fill.
+
+---
+
+## [v1.2.2] — 2026-12-27
+### Added
+- **First persistent-key signed public release** (`WellSync-v1.2.2.apk` + `SHA256SUMS.txt`) with automatic strictly-increasing `versionCode` so all future releases upgrade cleanly in place without uninstalling or re-pairing Health Connect.
+- **General `Customize…` modal & first-login onboarding:** New accounts can choose **1 to 6 numeric scores** from a 17-metric pre-defined catalog (including Headaches / Migraine, Bloating, Acid Reflux, Nausea, Fatigue, Brain Fog, Dizziness, Muscle Soreness, Back/Neck Pain, Breathing/Congestion, Anxiety, and Overall Recovery alongside Joint Pain, IBS Pain, Energy, Stress, and Mood).
+- **Dedicated Health Connect Sync popup in Settings (⚙):** Once Health Connect is connected and paired, the top native Android sync bar hides automatically and sync status, manual 7D/30D sync buttons, permissions, and server URL settings live cleanly inside **Settings (⚙) → Health Connect Sync…**.
+- **Decluttered top bar:** Moved Day/Night theme toggle into Settings and replaced the Refresh button text with a compact spinning refresh icon.
+
+---
+
+## [v1.2.1] — 2026-12-27
+### Added
+- **WellSync brand artwork:** Wired high-resolution interlocking wave-mark PNG assets across the web navbar, login screen, PWA manifest, browser favicons, `ntfy` badges, and Android adaptive launcher icon (padded within Android's 66dp safe zone).
+
+---
+
+## [v1.2.0] — 2026-12-27
+### Added
+- **WellSync Brand Retheme (`@wellsync`):**
+  - Centralized design tokens (`#0F766E` Deep Teal, `#5EEAD4` Soft Sage, `#F8FAFC` Linen Light default canvas, and `#0B1717` / `#102422` low-glare Bedside Night mode).
+  - `Plus Jakarta Sans` headings, `Inter` body text, and `IBM Plex Mono` (`tabular-nums`) for all telemetry, lag offsets, sample sizes (`n`), `AHI`, and `r_s`.
+  - Subtle shaded protocol windows, data-quality flags (`missing_cpap`, `partial_sync`, `split_session`), and clinician-ready non-diagnostic framing on charts and weekly digests.
+
+---
+
+## [v1.1.0] — 2026-12-27
+### Changed
+- **Rebranded to WellSync** across the web dashboard, notifications, invite codes (`WS-XXXX-XXXX`), and Android companion app (`com.wellsync.app`).
+- **Onboarding & Help:** Added a first-launch interactive Guided Tour, a **Getting Started** guide, and a searchable **FAQ** under the Settings (⚙) menu.
+- **Clipboard & modal polish:** Added cross-browser clipboard fallback for Invite Link/Code copy buttons and pinned modal close (`×`) buttons cleanly to the top-right.
+
+---
+
+## [v1.0.1] — 2026-12-27
+### Fixed
+- **Android 15 edge-to-edge layout:** Applied `WindowInsetsCompat` padding for status bars, display cutouts/notches, navigation bars, and soft keyboard (`IME`) so top controls are never hidden behind system icons.
+
+---
+
+## [v1.0.0] — 2026-12-26
+### Added
+- **Initial native Android companion app:** Direct Google Health Connect (`1.1.0`) background syncing every 2 hours + foreground auto-pairing over authenticated HTTPS sessions (replacing third-party webhook apps).
+- **Core platform foundations:** Multi-user invite-only accounts with isolated datasets, peer-reviewed clinical evidence standard (openFDA + human clinical PubMed trials/guidelines), shared TTL AI lookup caching, automatic outgoing PII anonymization, multimodal Food & Diet tracker (Text / Voice / Camera + FODMAP & allergy conflict screening), Clinical Lab screenshot scanner, Medication label scanner, and positive-first AI insights & recommendations.

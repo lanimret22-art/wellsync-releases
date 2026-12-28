@@ -88,7 +88,7 @@ To get automatic update notifications and one-tap upgrades whenever a new WellSy
    ```
 4. Tap **Add** → **Install**. Obtainium will automatically check for new signed releases and upgrade WellSync in place.
 
-> **Built-in update alert:** Starting in `v1.2.4`, WellSync also shows a top-of-screen **App Update** banner inside the app whenever a newer signed APK is published.
+> **Built-in update alert:** Starting in `v0.9.0-beta`, WellSync also shows a top-of-screen **App Update** banner inside the app whenever a newer signed APK is published.
 
 ---
 

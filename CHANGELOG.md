@@ -10,6 +10,14 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 *(Delivered automatically to all web & Android app users — no APK update required)*
 
 ### Added
+- **Image & PDF PHI Privacy Guardrails (EXIF/Metadata Stripping & Blackout Redactor):**
+  - Added a zero-dependency server-side media sanitizer (`app/analytics/media_sanitizer.py`) that automatically strips embedded JPEG EXIF/GPS/XMP/COM segments, PNG text/EXIF chunks, WebP EXIF/XMP metadata, and PDF author/title/XMP fields before any lab screenshot, PDF, medication label, or meal photo is sent to Gemini Vision.
+  - Removed `prescriber` and `pharmacy` fields from medication label AI extraction so provider and pharmacy details are never extracted or sent back by external Vision calls.
+  - Added an interactive touch- and mouse-friendly **Redact / Black Out PHI** canvas editor on **Labs & Tests** and the **Medication Label Scanner** with drag-to-blackout boxes, a one-tap **Mask Top Header (18%)** shortcut, Undo/Clear, and client-side EXIF removal on apply.
+- **Explicit Privacy Consent, Local-Only AI Toggle & One-Time Password Recovery:**
+  - Added idempotent database migration (`016_consent_and_recovery_codes.sql`) with automatic startup schema enforcement, recording consent timestamps (`tos_accepted_at`, `privacy_accepted_at`, `consent_version`), per-user `ai_consent_enabled`, and SHA-256 hashed single-use `password_recovery_codes`.
+  - Added a **Privacy & AI Processing** control in **Settings (⚙) → Customize…** (**Allow Anonymized Gemini AI Analysis**) plus an informational-use & privacy acknowledgement on account registration; turning off external AI runs WellSync 100% locally with zero external Gemini calls.
+  - Added a rate-limited **Forgot Password?** recovery flow on Sign In (`WR-XXXX-XXXX` single-use 24-hour codes) paired with an admin recovery code generator inside **Manage Invites**, automatically invalidating prior sessions on password reset.
 - **Weekly & Event-Driven Digest Foundations (Schema, Gating & Payload Serializer):**
   - Added idempotent database migration (`015_digest_runs_and_med_intervals.sql`) introducing `digest_runs` (keyed by `(profile_id, period_type, period_key, trigger_reason)` + SHA-256 `idempotency_key`), effective-dated `medication_intervals` (`start_date`, `end_date`, `dose`, `change_type`), and per-user `llm_usage_ledger` accounting — keeping `raw_ingest_batches` and `metric_observations` separate so 48-hour grace reconciliations never mutate sent digests.
   - Added pure-Python deterministic `should_trigger_digest()` evaluator (`app/worker/digest_gate.py`) with Spearman rank correlations (`r_s`), lag offsets (`t0`–`t-2d`), data-quality flags (`missing_cpap`, `partial_sync`, `split_session`), medication stabilization windows, 48-hour cooldowns, monthly extra-run caps, and duplicate-retry idempotency before any LLM call.
@@ -23,6 +31,7 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Mobile header stacking:** Positioned the active tab name (e.g., *Overview*) directly below the **WellSync** name and logo on mobile screens.
 
 ### Improved
+- **Non-diagnostic informational framing:** Softened clinical phrasing across recall popovers, recommendations, and medication screening (*Relevance & Discussion Summary*, *Entry & Label Verification Checks*, and *Discuss with Pharmacist*) to reinforce informational clinician-review guidance.
 - **Plain-English data tags & chart labels:** Replaced raw internal tags (like `missing_vitals`, `partial_sync`, `missing_stages`) with friendly descriptions (*No overnight vitals*, *Partial data*, *Stages unavailable*), and replaced statistical shorthand (`n=6`, `r_s=`, `t-2d..t0`, `±14d`) with everyday labels (*6 readings*, *14 days before vs. after*, *Moderate link*).
 - **Navigation order:** Moved **Recommendations** right after **Journal & Effects**, and moved **Labs & Tests** to the end of both desktop and mobile navigation menus.
 - **Health Connect Sync client download & version status:** Moved the Android Companion App download box (with Copy URL, Download Latest APK, **How-to install**, and installed vs. latest app version indicator) from **Customize…** into **Settings (⚙) → Health Connect Sync…**, and simplified **Sync HC Now** to **Sync Now**.

@@ -9,7 +9,14 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 ## [Dashboard & Web Updates — Dec 28, 2026]
 *(Delivered automatically to all web & Android app users — no APK update required)*
 
+### Added
+- **All Tracked Vitals & Activity Graphs:** The **Vitals & Activity** tab now automatically renders individual trend graphs (with latest, average, min–max range, sample size `n=`, and hover tooltips) for every synced metric that has data — including Steps, Active Calories, Distance, Total Calories, Hydration, Heart Rate, Resting Heart Rate, HRV, SpO₂, Respiratory Rate, Body Weight, Body Fat %, Blood Glucose, Body Temperature, VO₂ Max, and any additional synced biometric series.
+- **Nutritional Trends & Breakdown Graphs:** Added 4 interactive daily nutrition graphs below the Food Log on **Food Log & Nutrition Lookup** — Daily Calories (with rolling 7D average), Daily Fats & Saturated Fat, Daily Cholesterol (with 300 mg reference line), and FODMAP & Dietary Conflict exposure.
+- **Combined Meds & Supps + Med Intel:** Merged **Med Intel** directly below your regimen list inside **Meds & Supps**, and added a **Risky & Relevant Med Intel Alerts** flag section inside the top Safety Screen card so clicking any active FDA recall, boxed warning, or safety study jumps directly to and expands its full details below.
+- **Mobile Client Update Alert Banner:** Added a top-of-screen pop-up notification inside the Android companion app whenever a newer signed WellSync APK is published, with a direct download link and per-version dismiss.
+
 ### Improved
+- **Renamed Food tab:** Updated **Food & Diet** to **Food Log & Nutrition Lookup** across navigation, mobile drawer, tour, and guides.
 - **Persistent active tab on refresh:** Refreshing the page or pulling to refresh now keeps you on the tab you were viewing instead of jumping back to Overview.
 - **Instant load with zero layout shift:** Displays your last rendered stats and insights immediately while fresh data syncs in the background.
 - **Cleaner mobile header:** Tab name now sits cleanly next to the hamburger menu on the left, with the WellSync mark and wordmark aligned on the right.
@@ -24,6 +31,12 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 ### Fixed
 - **Eliminated random `429` errors on Recommendations and AI views:** Automatic page/tab loads now gracefully serve the latest cached analysis or statistical baseline during cooldowns instead of showing an error screen, with a 15-minute cooldown preventing fallback retry storms.
 - **Customize modal scrolling:** Removed nested scroll containers so all Overview Highlighted Stats and all 17 Wellness Check-In options scroll smoothly on phones and desktop.
+
+---
+
+## [v1.2.4] — 2026-12-28
+### Added
+- **Built-in App Update Detection:** Exposes the installed WellSync Android version (`appVersion` / `appVersionCode` and `WellSyncAndroid/<version>` User-Agent) to the dashboard so the top-of-screen update banner automatically notifies you whenever a newer signed APK is available and disappears once updated.
 
 ---
 

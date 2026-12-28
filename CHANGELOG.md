@@ -35,6 +35,7 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Consolidated Med Intel priority view:** Unified FDA Recalls, Dosage Checks, Interactions, Medication Profiles, and Peer-Reviewed Studies into a single expandable list with compact 2-line previews sorted by highest risk and relevance first.
 
 ### Fixed
+- **Linen Light popover & tooltip contrast:** Replaced remaining hardcoded dark-mode pastel/white text colors inside hover popovers, chart tooltips, detail panels, and delete confirmation modals with accessible theme-aware tokens (Deep Teal `#0F766E`, dark slate `#0F172A`, and crimson/amber inks on Linen Light) and prevented native browser `title` tooltips from overlapping styled check-in popovers.
 - **Overnight Sleep Stages & Heart Rate chart (formerly Epoch Vitals Timeline):** Rebuilt into a clean 4-lane sleep stage hypnogram (*Awake / REM / Light / Deep*) with proportional stage bars, interactive hover tooltips, optional heart rate overlay, and evenly spaced non-overlapping clock labels.
 - **Overview AI badge text:** Removed the misleading `Local Analytics (Set GEMINI_API_KEY)` developer label when showing baseline summaries during refresh cooldowns, displaying **WellSync Summary** instead.
 - **Eliminated random `429` errors on Recommendations and AI views:** Automatic page/tab loads now gracefully serve the latest cached analysis or statistical baseline during cooldowns instead of showing an error screen, with a 15-minute cooldown preventing fallback retry storms.

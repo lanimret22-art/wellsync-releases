@@ -42,13 +42,14 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 
 ---
 
-## [v1.2.4] — 2026-12-28
+## [v0.9.0-beta] — 2026-12-28
 ### Added
-- **Built-in App Update Detection:** Exposes the installed WellSync Android version (`appVersion` / `appVersionCode` and `WellSyncAndroid/<version>` User-Agent) to the dashboard so the top-of-screen update banner automatically notifies you whenever a newer signed APK is available and disappears once updated.
+- **Built-in App Update Detection:** Exposes the installed WellSync Android version (`appVersion` / `appVersionCode` and `WellSyncAndroid/<version>` User-Agent) to the dashboard so the top-of-screen **App Update** banner automatically notifies you whenever a newer signed beta APK is published and clears once upgraded.
+- **Sub-1.0 Beta Versioning:** Standardized beta release numbering to `v0.9.x-beta` ahead of the `v1.0.0` Google Play Store launch, using a strictly monotonic `versionCode` (`20900+`) so all existing signed installs upgrade cleanly in place without uninstalling or re-pairing Health Connect.
 
 ---
 
-## [v1.2.3] — 2026-12-27
+## [v0.8.0-beta] — 2026-12-27
 ### Fixed
 - **Android Food Journal (and Lab / Label) camera capture:** Switched to Android's native `TakePicture` contract with proper runtime `CAMERA` permission handoff and Android 11+ `<queries>` camera visibility so tapping **Take Photo (Camera)** opens the system camera reliably on Android 11–15 devices.
 - **Mobile Highlighted Stats overlap:** Stacked card titles above status badges on narrow screens so long pills (e.g., Blood Pressure stage, Out-of-Range Labs, Steps) never overlap card headings.
@@ -59,22 +60,22 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 
 ---
 
-## [v1.2.2] — 2026-12-27
+## [v0.7.0-beta] — 2026-12-27
 ### Added
-- **First persistent-key signed public release** (`WellSync-v1.2.2.apk` + `SHA256SUMS.txt`) with automatic strictly-increasing `versionCode` so all future releases upgrade cleanly in place without uninstalling or re-pairing Health Connect.
+- **First persistent-key signed public beta release** (`SHA256SUMS.txt` + signed APK) with automatic strictly-increasing `versionCode` so all future releases upgrade cleanly in place without uninstalling or re-pairing Health Connect.
 - **General `Customize…` modal & first-login onboarding:** New accounts can choose **1 to 6 numeric scores** from a 17-metric pre-defined catalog (including Headaches / Migraine, Bloating, Acid Reflux, Nausea, Fatigue, Brain Fog, Dizziness, Muscle Soreness, Back/Neck Pain, Breathing/Congestion, Anxiety, and Overall Recovery alongside Joint Pain, IBS Pain, Energy, Stress, and Mood).
 - **Dedicated Health Connect Sync popup in Settings (⚙):** Once Health Connect is connected and paired, the top native Android sync bar hides automatically and sync status, manual 7D/30D sync buttons, permissions, and server URL settings live cleanly inside **Settings (⚙) → Health Connect Sync…**.
 - **Decluttered top bar:** Moved Day/Night theme toggle into Settings and replaced the Refresh button text with a compact spinning refresh icon.
 
 ---
 
-## [v1.2.1] — 2026-12-27
+## [v0.6.0-beta] — 2026-12-27
 ### Added
 - **WellSync brand artwork:** Wired high-resolution interlocking wave-mark PNG assets across the web navbar, login screen, PWA manifest, browser favicons, `ntfy` badges, and Android adaptive launcher icon (padded within Android's 66dp safe zone).
 
 ---
 
-## [v1.2.0] — 2026-12-27
+## [v0.5.0-beta] — 2026-12-27
 ### Added
 - **WellSync Brand Retheme (`@wellsync`):**
   - Centralized design tokens (`#0F766E` Deep Teal, `#5EEAD4` Soft Sage, `#F8FAFC` Linen Light default canvas, and `#0B1717` / `#102422` low-glare Bedside Night mode).
@@ -83,7 +84,7 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 
 ---
 
-## [v1.1.0] — 2026-12-27
+## [v0.4.0-beta] — 2026-12-27
 ### Changed
 - **Rebranded to WellSync** across the web dashboard, notifications, invite codes (`WS-XXXX-XXXX`), and Android companion app (`com.wellsync.app`).
 - **Onboarding & Help:** Added a first-launch interactive Guided Tour, a **Getting Started** guide, and a searchable **FAQ** under the Settings (⚙) menu.
@@ -91,13 +92,13 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 
 ---
 
-## [v1.0.1] — 2026-12-27
+## [v0.2.0-beta] — 2026-12-27
 ### Fixed
 - **Android 15 edge-to-edge layout:** Applied `WindowInsetsCompat` padding for status bars, display cutouts/notches, navigation bars, and soft keyboard (`IME`) so top controls are never hidden behind system icons.
 
 ---
 
-## [v1.0.0] — 2026-12-26
+## [v0.1.0-beta] — 2026-12-26
 ### Added
 - **Initial native Android companion app:** Direct Google Health Connect (`1.1.0`) background syncing every 2 hours + foreground auto-pairing over authenticated HTTPS sessions (replacing third-party webhook apps).
 - **Core platform foundations:** Multi-user invite-only accounts with isolated datasets, peer-reviewed clinical evidence standard (openFDA + human clinical PubMed trials/guidelines), shared TTL AI lookup caching, automatic outgoing PII anonymization, multimodal Food & Diet tracker (Text / Voice / Camera + FODMAP & allergy conflict screening), Clinical Lab screenshot scanner, Medication label scanner, and positive-first AI insights & recommendations.

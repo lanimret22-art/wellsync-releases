@@ -21,7 +21,7 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 ### Improved
 - **Plain-English data tags & chart labels:** Replaced raw internal tags (like `missing_vitals`, `partial_sync`, `missing_stages`) with friendly descriptions (*No overnight vitals*, *Partial data*, *Stages unavailable*), and replaced statistical shorthand (`n=6`, `r_s=`, `t-2d..t0`, `±14d`) with everyday labels (*6 readings*, *14 days before vs. after*, *Moderate link*).
 - **Navigation order:** Moved **Recommendations** right after **Journal & Effects**, and moved **Labs & Tests** to the end of both desktop and mobile navigation menus.
-- **Health Connect Sync client download:** Moved the Android Companion App download box (with Copy URL, Download Latest APK, and **How-to install**) from **Customize…** into **Settings (⚙) → Health Connect Sync…**.
+- **Health Connect Sync client download & copy:** Moved the Android Companion App download box (with Copy URL, Download Latest APK, and **How-to install**) from **Customize…** into **Settings (⚙) → Health Connect Sync…**, and simplified the **Sync HC Now** button label to **Sync Now**.
 - **Med Intel dismissals & High-Concern Safety Screen:** Added quick **Dismiss** buttons to all Med Intel alerts (recalls, dosage checks, interactions, FDA boxed warnings, and studies), and limited top Safety Screen banners strictly to **High Concern** alerts with a jump link to Med Intel for lower-concern items.
 - **Renamed Food tab:** Updated **Food & Diet** to **Food Log & Nutrition Lookup** across navigation, mobile drawer, tour, and guides.
 - **Persistent active tab on refresh:** Refreshing the page or pulling to refresh now keeps you on the tab you were viewing instead of jumping back to Overview.

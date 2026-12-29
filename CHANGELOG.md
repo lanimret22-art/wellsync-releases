@@ -6,6 +6,30 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 
 ---
 
+## [Dashboard & Web Updates — Dec 29, 2026]
+*(Delivered automatically to all web & Android app users; Android Biometric Lock activates in the next APK release)*
+
+### Added
+- **Robust Dietary Structure (Allergies/Intolerances + Specific Diet Plans):**
+  - Separated **Allergies & Intolerances** from **Active Diet Plans** on **Food Log & Nutrition Lookup** with one-tap quick toggles for `Low-FODMAP`, `Paleo`, `Vegan`, `Vegetarian`, `Pescatarian`, `Keto / Low-Carb`, `Mediterranean`, `DASH / Low-Sodium`, `Low Cholesterol`, `Whole30`, `Anti-Inflammatory`, `Halal`, and `Kosher`.
+  - Added deterministic diet-plan conflict evaluation in `app/analytics/food_analyzer.py` and automatic schema migration (`018_diet_plans_and_barcode_method.sql`, applied automatically on startup).
+- **1-Tap Recent & Favorite Meals + Zero-AI-Cost Barcode Scanner:**
+  - Added `GET /v1/food-logs/frequent` and a **1-Tap Recent & Favorite Meals** strip on **Food Log & Nutrition Lookup** so repeat meals log in a single click (`input_method: "quick"`).
+  - Added a 4th **Barcode** tab powered by the free public OpenFoodFacts v2 API (`GET /v1/food/barcode/{code}`, cached 30 days in `ai_lookup_cache` with zero AI cost, works even in 100% Local Mode) with live camera scanning (`BarcodeDetector`) and manual UPC/EAN entry fallback, automatically checking all allergies and active diet plans.
+- **Interactive Lab Biomarker Trend Graphs:**
+  - Added a **Lab Biomarker Trends** SVG chart card to **Labs & Tests** featuring marker selector pills, shaded green normal reference bands (`ref_low`–`ref_high`), flag-colored data points, vertical protocol-change timeline lines, unified tap/hover detail popups (`bindChartTooltip`), and row-click jump from Lab History.
+- **One-Click Doctor Visit Summary (Printable PDF):**
+  - Added `GET /v1/export/clinician-summary?days=90` and a **Doctor Visit Summary (Printable PDF)** modal accessible from **Overview**, **Settings (⚙)**, and the mobile navigation drawer with selectable `30D`/`90D`/`180D` windows, section checkboxes (Sleep & Vitals, Labs, Meds & Audit, Diet & Allergies, Protocol & Clinician Questions), and clean print/PDF export with non-diagnostic framing.
+- **Weekly & Event-Driven Digest Check-In UI:**
+  - Wired `GET /v1/digests/latest` and `POST /v1/digests/evaluate` directly to the deterministic `should_trigger_digest()` evaluator, `build_digest_payload()`, and `digest_runs` table, surfacing a calm **Weekly & Event-Driven Check-In** card on **Overview**.
+- **Full User Data Export (ZIP) & Public Legal Pages:**
+  - Added `GET /v1/profile/export` and **Settings (⚙) → Download All My Data (ZIP)** to export a strictly user-scoped ZIP archive of CSV tables, `summary.json`, `ai_reports.json`, and `README.txt` (excluding all passwords, tokens, and recovery hashes).
+  - Added public standalone **Privacy Policy** (`/privacy`) and **Terms of Use** (`/terms`) pages linked from the Sign-In/Registration screen and **Settings (⚙)**.
+- **Android Biometric App Lock (Ready for Next APK Release):**
+  - Added `androidx.biometric:biometric:1.1.0`, `SyncPrefs.biometricLockEnabled`, `BiometricPrompt` lock gating on cold start / >60s background return, and native WebView bridge controls wired to **Settings (⚙) → Customize… → Biometric App Lock (Android)**.
+
+---
+
 ## [Dashboard & Web Updates — Dec 28, 2026]
 *(Delivered automatically to all web & Android app users — no APK update required)*
 

@@ -49,6 +49,10 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Consolidated Med Intel priority view:** Unified FDA Recalls, Dosage Checks, Interactions, Medication Profiles, and Peer-Reviewed Studies into a single expandable list with compact 2-line previews sorted by highest risk and relevance first.
 
 ### Fixed
+- **Health Connect Sleep Scores & Local Timezone Wake Dates:**
+  - Added a deterministic **WellSync Composite Sleep Score (0–100)** in `HealthConnectConnector` (weighted from total sleep duration, sleep efficiency %, and restorative Deep + REM balance, preserving explicit vendor scores when provided) so newly synced Android Health Connect nights update **Avg Sleep Score**, the Sleep Score trend chart, and nightly rings automatically.
+  - Added idempotent backfill migration (`017_backfill_hc_sleep_scores.sql`, applied automatically on startup) to compute sleep scores for existing Health Connect nights that previously stored `NULL`.
+  - Fixed `_local_wake_date()` in `HealthConnectConnector` (and added `startZoneOffset`/`endZoneOffset` in `HealthConnectSyncManager.kt`) to honor device zone offsets and the server's configured `TZ` so late-afternoon sessions stay on the correct local calendar date.
 - **UI contrast, responsive layout, chart & data-consistency polish (verified via browser simulation):**
   - Fixed invisible white-on-white **Recommendations** hero heading and pale-mint active tab/dropdown/mobile-drawer text contrast in **Linen Light** theme.
   - Styled `<input type="number">`, `<input type="url">`, `<input type="email">`, `<input type="search">`, and `<textarea>` uniformly across both Linen Light and Bedside Night themes (fixing the bright-white Server URL input in Health Connect Sync, raw Lab reference-range inputs, and narrow Food Log textarea), and fixed mid-word URL wrapping.

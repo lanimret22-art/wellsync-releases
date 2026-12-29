@@ -28,6 +28,11 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Android Biometric App Lock (Ready for Next APK Release):**
   - Added `androidx.biometric:biometric:1.1.0`, `SyncPrefs.biometricLockEnabled`, `BiometricPrompt` lock gating on cold start / >60s background return, and native WebView bridge controls wired to **Settings (⚙) → Customize… → Biometric App Lock (Android)**.
 
+### Fixed
+- **Doctor Visit Summary Print / Save as PDF & Cached Safety Questions:**
+  - Replaced popup-dependent printing (`window.open`) with popup-blocker-proof hidden `<iframe>` printing, added a **Download Printable File** (`.html`) button and auto-retry on network errors, and wired native Android `PrintManager` (`printHtml`) for the next APK release.
+  - Fixed `PostgresIngestRepository.get_regimen_safety()` when called without a fingerprint so cached medication safety clinician questions are included in the Doctor Visit Summary.
+
 ---
 
 ## [Dashboard & Web Updates — Dec 28, 2026]

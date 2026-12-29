@@ -49,6 +49,7 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Consolidated Med Intel priority view:** Unified FDA Recalls, Dosage Checks, Interactions, Medication Profiles, and Peer-Reviewed Studies into a single expandable list with compact 2-line previews sorted by highest risk and relevance first.
 
 ### Fixed
+- **Stuck chart popups on tap/click:** Dismisses `#chart-tooltip` automatically when selecting a sleep night (before SVG redraw), scrolling, switching tabs, pressing `Escape`, or tapping anywhere outside or directly on the tooltip on touchscreens, and clamps tooltip horizontal placement inside narrow phone viewports.
 - **Health Connect Sleep Scores & Local Timezone Wake Dates:**
   - Added a deterministic **WellSync Composite Sleep Score (0–100)** in `HealthConnectConnector` (weighted from total sleep duration, sleep efficiency %, and restorative Deep + REM balance, preserving explicit vendor scores when provided) so newly synced Android Health Connect nights update **Avg Sleep Score**, the Sleep Score trend chart, and nightly rings automatically.
   - Added idempotent backfill migration (`017_backfill_hc_sleep_scores.sql`, applied automatically on startup) to compute sleep scores for existing Health Connect nights that previously stored `NULL`.

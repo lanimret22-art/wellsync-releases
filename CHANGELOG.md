@@ -27,6 +27,9 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
   - Added public standalone **Privacy Policy** (`/privacy`) and **Terms of Use** (`/terms`) pages linked from the Sign-In/Registration screen and **Settings (⚙)**.
 - **Android Biometric App Lock (Ready for Next APK Release):**
   - Added `androidx.biometric:biometric:1.1.0`, `SyncPrefs.biometricLockEnabled`, `BiometricPrompt` lock gating on cold start / >60s background return, and native WebView bridge controls wired to **Settings (⚙) → Customize… → Biometric App Lock (Android)**.
+- **Cross-Domain Data Correlations Engine (Food Journal + Biometric Devices + Check-Ins):**
+  - Expanded `compute_health_correlations()` (`app/analytics/correlations.py`) to correlate logged foods, allergens, High-FODMAP triggers, recurring dishes, daily nutrition totals (sodium, saturated fat, sugar, fiber, calories), Quick Check-In diet/lifestyle tags, custom symptom metrics (e.g., Headaches, Fatigue, Bloating / GI), and all synced biometric device metrics (sleep stages/score, HRV, resting HR, BP, steps, SpO₂, blood glucose, CPAP AHI) across same-day and next-day (`t+1`) windows.
+  - Added plain-English **Observed Data Correlations** (e.g., *"Bloating / GI averages 2.3 pts higher on days when Dairy is eaten"*) directly inside **Recommendations** (as both a dedicated correlation card and tailored Wins / Next Steps), **Doctor Visit Summary** (dedicated toggleable section in modal preview + printed PDF/HTML + automatic clinician discussion questions), **Overview**, and **Journal & Effects**.
 
 ### Fixed
 - **Doctor Visit Summary Print / Save as PDF & Cached Safety Questions:**

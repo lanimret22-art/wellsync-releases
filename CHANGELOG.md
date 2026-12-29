@@ -31,6 +31,7 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Mobile header stacking:** Positioned the active tab name (e.g., *Overview*) directly below the **WellSync** name and logo on mobile screens.
 
 ### Improved
+- **Merged Digestive Check-In Metric:** Removed the separate **IBS / Abdominal Pain** check-in option and merged it into the more general **Bloating, Gas & Abdominal Discomfort** (`0–10`) metric, automatically migrating existing profile configurations and preserving all historical digestive check-in scores and correlations without data loss.
 - **Non-diagnostic informational framing:** Softened clinical phrasing across recall popovers, recommendations, and medication screening (*Relevance & Discussion Summary*, *Entry & Label Verification Checks*, and *Discuss with Pharmacist*) to reinforce informational clinician-review guidance.
 - **Plain-English data tags & chart labels:** Replaced raw internal tags (like `missing_vitals`, `partial_sync`, `missing_stages`) with friendly descriptions (*No overnight vitals*, *Partial data*, *Stages unavailable*), and replaced statistical shorthand (`n=6`, `r_s=`, `t-2d..t0`, `±14d`) with everyday labels (*6 readings*, *14 days before vs. after*, *Moderate link*).
 - **Navigation order:** Moved **Recommendations** right after **Journal & Effects**, and moved **Labs & Tests** to the end of both desktop and mobile navigation menus.

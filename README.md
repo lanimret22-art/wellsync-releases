@@ -10,6 +10,13 @@ Official public download repository for the **WellSync** Android companion app w
 >
 > **Privacy & Security:** This repository contains **only** signed Android APKs, `SHA256SUMS.txt` verification checksums, and public release notes — no source code, no server credentials, and no personal health data. All signed releases upgrade cleanly in place without losing your login or Health Connect permissions.
 
+## What&rsquo;s Included in WellSync
+
+- **Automatic Google Health Connect Sync:** Background sync (~every 2 hours + on app open) for Sleep &amp; Stages (with WellSync Composite Sleep Score), Blood Pressure, Heart Rate, Resting HR, HRV, SpO₂, Respiratory Rate, Steps, Active Calories, Distance, Hydration, Weight, Body Fat %, Blood Glucose, Temperature, and VO₂ Max.
+- **Food Log, Zero-AI Barcode Scanner &amp; Diet Plans:** Log meals by typing, voice, camera photo, 1-tap favorites, or UPC/EAN barcode scan (OpenFoodFacts, cached locally with zero AI cost) with separate **Allergies &amp; Intolerances** and **Specific Diet Plans** (`Low-FODMAP`, `Paleo`, `Vegan`, `Vegetarian`, `Pescatarian`, `Keto`, `Mediterranean`, `DASH`, `Whole30`, `Halal`, `Kosher`).
+- **Labs, Med Intel &amp; PHI Privacy Tools:** Interactive **Lab Biomarker Trend Graphs** with normal reference bands, touch-friendly **PHI Blackout Redactor** &amp; automatic EXIF/PDF stripping, live **openFDA** recalls &amp; peer-reviewed **NIH PubMed** screening, **100% Local AI Mode**, and **Download All My Data (ZIP)**.
+- **Cross-Domain Correlations &amp; Doctor Visit Summary (PDF):** Correlates foods, synced biometrics, wellness check-ins, and optional silent local weather/humidity (gated by strict data-sufficiency thresholds), surfaced in **Recommendations** and a one-click printable **Doctor Visit Summary** (with native Android PDF/Print support &amp; optional **Biometric App Lock** starting in the next beta APK).
+
 ---
 
 ## Quick Overview: How Sideloading Works (Temporary During Beta)

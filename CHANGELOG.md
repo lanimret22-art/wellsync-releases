@@ -6,6 +6,21 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 
 ---
 
+## [Dashboard & Web Updates — Dec 30, 2026]
+*(Delivered automatically to all web & Android app users)*
+
+### Improved
+- **Calm Brand Refresh & Dial-Driven Overview (`@wellsync` Marketing Strategy Alignment):**
+  - Updated Sign-In tagline to *"Turn your daily health data into clearer conversations with your doctor."*
+  - Replaced text-heavy Overview cards with calm, color-coded SVG radial dials (**Health Pulse** stat dials + 3-column **Weekly Digest**, **Med Safety & Intel**, and **Wins & Next Steps** status dials) where detailed narratives and context live cleanly behind hover popovers and click-to-open full detail views (**Full Analysis →**, **Full Check-In →**, and target tabs).
+- **Persistent Top-Bar Quick-Log Buttons (`+ Food` & `+ Check-In`):**
+  - Added compact **+ Food** and **+ Check-In** shortcuts to the top bar across every tab; **+ Food** jumps directly to meal/barcode entry and **+ Check-In** opens the live Symptom & Wellness Check-In widget in a quick modal from any page without losing your place.
+- **Streamlined Settings (`⚙`), Customize, and New Help (`?`) Menu:**
+  - Added a dedicated **Help (`?`)** menu in the header housing **Getting Started**, **FAQ**, **Take Guided Tour**, and public **Privacy** / **Terms** links.
+  - Moved **Change Password**, **Download All My Data (ZIP)**, and **Remove All My Data** into **Customize & Account…** (`Account & Data` section), keeping the **Settings (`⚙`)** menu concise and uncluttered.
+
+---
+
 ## [Dashboard & Web Updates — Dec 29, 2026]
 *(Delivered automatically to all web & Android app users; Android Biometric Lock activates in the next APK release)*
 

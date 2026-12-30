@@ -15,6 +15,8 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
   - Replaced text-heavy Overview cards with calm, color-coded SVG radial dials (**Health Pulse** stat dials + 3-column **Weekly Digest**, **Med Safety & Intel**, and **Wins & Next Steps** status dials) where detailed narratives and context live cleanly behind hover popovers and click-to-open full detail views (**Full Analysis →**, **Full Check-In →**, and target tabs).
 - **Persistent Top-Bar Quick-Log Buttons (`+ Food` & `+ Check-In`):**
   - Added compact **+ Food** and **+ Check-In** shortcuts to the top bar across every tab; **+ Food** jumps directly to meal/barcode entry and **+ Check-In** opens the live Symptom & Wellness Check-In widget in a quick modal from any page without losing your place.
+- **Mobile Swipe Tab Navigation:**
+  - Added horizontal touch-swipe navigation on mobile browsers/Android WebView (`swipe left` for next tab, `swipe right` for previous tab across the 8 main sections), with guards preventing misfires inside modals, drawers, sliders, inputs, redaction canvas, or horizontally scrollable tables.
 - **Streamlined Settings (`⚙`), Customize, and New Help (`?`) Menu:**
   - Added a dedicated **Help (`?`)** menu in the header housing **Getting Started**, **FAQ**, **Take Guided Tour**, and public **Privacy** / **Terms** links.
   - Moved **Change Password**, **Download All My Data (ZIP)**, and **Remove All My Data** into **Customize & Account…** (`Account & Data` section), keeping the **Settings (`⚙`)** menu concise and uncluttered.

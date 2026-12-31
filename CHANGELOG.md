@@ -13,6 +13,9 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Read-Only Demo Profile for Testers:** Signed-in non-admin testers can now switch to the sample **Alex (Demo)** profile via the top-bar profile switcher to explore populated dashboards, charts, labs, medications, food logs, and the Doctor Visit Summary in a safe, read-only environment without affecting their own data.
 - **Server-Enforced Read-Only Protection:** Blocks edits, deletions, exports, and AI force-refreshes while exploring Demo mode, displays a clear **Read-Only Demo** banner with a one-click return button, and preserves full Demo management/reset controls for admins.
 
+### Fixed
+- **Canonical Public URL for Invite & Sync Links:** Added an optional `PUBLIC_BASE_URL` server setting so copied invite links and ingest endpoints always use the public HTTPS address rather than a local LAN or tailnet IP when the admin is connected locally.
+
 ---
 
 ## [v0.9.1-beta] — 2026-12-31

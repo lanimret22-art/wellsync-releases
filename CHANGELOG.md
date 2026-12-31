@@ -6,6 +6,15 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 
 ---
 
+## [Dashboard & Web Updates — Dec 31, 2026]
+*(Delivered automatically to all web & Android app users)*
+
+### Added
+- **Read-Only Demo Profile for Testers:** Signed-in non-admin testers can now switch to the sample **Alex (Demo)** profile via the top-bar profile switcher to explore populated dashboards, charts, labs, medications, food logs, and the Doctor Visit Summary in a safe, read-only environment without affecting their own data.
+- **Server-Enforced Read-Only Protection:** Blocks edits, deletions, exports, and AI force-refreshes while exploring Demo mode, displays a clear **Read-Only Demo** banner with a one-click return button, and preserves full Demo management/reset controls for admins.
+
+---
+
 ## [v0.9.1-beta] — 2026-12-31
 *(Signed Android Companion Beta APK · `versionCode 20901` — upgrades cleanly in place over `v0.9.0-beta`)*
 

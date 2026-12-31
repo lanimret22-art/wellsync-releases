@@ -37,7 +37,8 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
   - Moved **Change Password**, **Download All My Data (ZIP)**, and **Remove All My Data** into **Customize & Account…** (`Account & Data` section), keeping the **Settings (`⚙`)** menu concise and uncluttered.
 
 ### Fixed
-- **Mobile Widget Swipe & Silent Android Sync Refresh:**
+- **Mobile Widget Swipe, Client Update Detection & Silent Android Sync Refresh:**
+  - Reduced server-side `/v1/client/latest-release` cache TTL from 6 hours to 10 minutes and added live `?force=true` check whenever opening **Settings (⚙) → Health Connect Sync…** so newly published Android beta releases surface immediately.
   - Scoped horizontal scroll-yield checks strictly to `.table-wrap` and `.metric-switcher`, applied `touch-action: pan-y` across cards, radial dials, and SVG charts, and suppressed stray post-swipe clicks (`320ms`) so swiping with your finger on any widget works smoothly.
   - Replaced `webView.reload()` after Android Health Connect sync in `MainActivity.kt` with silent in-place `window.onNativeSyncComplete()` (`loadAll({ background: true })`) to eliminate the blank reload & scroll-to-top jump on launch (activates in next APK release; web scroll-position preservation added immediately).
 

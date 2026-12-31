@@ -14,6 +14,7 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Server-Enforced Read-Only Protection:** Blocks edits, deletions, exports, and AI force-refreshes while exploring Demo mode, displays a clear **Read-Only Demo** banner with a one-click return button, and preserves full Demo management/reset controls for admins.
 
 ### Fixed
+- **Strict Cross-User Privacy Isolation (Including Admin):** Removed admin ability to list or switch into other real users' profiles — both admins and standard users can now only view their own dataset and the sample **Alex (Demo)** profile (read-only for testers, editable/resettable for admins).
 - **Clearer Sign-In & Invite-Only Registration Flow:** Opening an `?invite=` link now shows only the dedicated **Create Account** form with an invitation banner (and a quiet *Already have an account?* link), while the standard sign-in page separates **Sign In**, **Create Account**, and **Reset Password** into three distinctly bordered tabs and framed form panels with crisp contrast in both light and dark themes.
 - **Canonical Public URL for Invite & Sync Links:** Added an optional `PUBLIC_BASE_URL` server setting so copied invite links and ingest endpoints always use the public HTTPS address rather than a local LAN or tailnet IP when the admin is connected locally.
 

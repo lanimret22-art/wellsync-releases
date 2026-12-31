@@ -10,6 +10,8 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 *(Delivered automatically to all web & Android app users)*
 
 ### Added
+- **Incident, Outbreak & Attack Tracker:** Users can now log specific health incidents (migraine attacks, skin outbreaks/hives, GI/IBS flares, asthma attacks, joint flares, panic attacks, allergy flares, reflux, palpitations, cold sores, or custom incidents) in real time or retroactively via the new top-bar **`+ Incident`** button or **Journal & Effects** tab, with 1–10 severity, optional duration, suspected triggers, and notes.
+- **Incident Correlations, Doctor Brief & Export:** Extended the cross-domain correlation engine to analyze incident types against same-day and prior-day foods, biometrics, sleep, check-ins, and silent local weather (behind strict minimum-sample gates), and added logged incidents to **Doctor Visit Summary**, sample Demo data, and ZIP exports (`incidents.csv`).
 - **Read-Only Demo Profile for Testers:** Signed-in non-admin testers can now switch to the sample **Alex (Demo)** profile via the top-bar profile switcher to explore populated dashboards, charts, labs, medications, food logs, and the Doctor Visit Summary in a safe, read-only environment without affecting their own data.
 - **Server-Enforced Read-Only Protection:** Blocks edits, deletions, exports, and AI force-refreshes while exploring Demo mode, displays a clear **Read-Only Demo** banner with a one-click return button, and preserves full Demo management/reset controls for admins.
 

@@ -16,7 +16,7 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Persistent Top-Bar Quick-Log Buttons (`+ Food` & `+ Check-In`):**
   - Added compact **+ Food** and **+ Check-In** shortcuts to the top bar across every tab; **+ Food** jumps directly to meal/barcode entry and **+ Check-In** opens the live Symptom & Wellness Check-In widget in a quick modal from any page without losing your place.
 - **Mobile Animated Swipe Tab Navigation & Topbar Fit:**
-  - Upgraded mobile touch-swipe navigation with live GPU-accelerated finger-following drag (`translate3d`), edge preview pill showing the target tab (`← Overview` / `Sleep →`), spring snap-back, and smooth slide-in/slide-out tab transitions (`touch-action: pan-y`, ignoring `22px` system back-swipe edges, modals, inputs, and scrollable tables).
+  - Upgraded mobile touch-swipe navigation to a silky 60fps side-by-side dual-panel drag engine (`passive: false` with `preventDefault()` once horizontal axis locks to prevent WebView scroll/`touchcancel`, `requestAnimationFrame` GPU `translate3d` batching, live adjacent-tab slide-in with zero blank gap, `overflow-x: clip`, and direction-aware horizontal scroll guards).
   - Moved the **Live** status pill next to the hamburger menu on mobile and tightened row-2 action buttons (`+ Food`, `+ Check-In`, profile avatar, Refresh, `?`, `⚙`) so every topbar icon fits cleanly without clipping on phone screens.
 - **Streamlined Settings (`⚙`), Customize, and New Help (`?`) Menu:**
   - Added a dedicated **Help (`?`)** menu in the header housing **Getting Started**, **FAQ**, **Take Guided Tour**, and public **Privacy** / **Terms** links.

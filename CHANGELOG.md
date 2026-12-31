@@ -6,6 +6,19 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 
 ---
 
+## [v0.9.1-beta] — 2026-12-31
+*(Signed Android Companion Beta APK · `versionCode 20901` — upgrades cleanly in place over `v0.9.0-beta`)*
+
+### Added
+- **Optional Android Biometric App Lock:** Added native `BiometricPrompt` lock gating (Fingerprint, Face Unlock, or device PIN) on app launch and after returning from >60s in the background, toggleable under **Settings (⚙) → Customize & Account… → Biometric App Lock (Android)**.
+- **Native Android PDF & Print Support:** Added a native `PrintManager` bridge (`printHtml`) so tapping **Print / Save as PDF** inside **Doctor Visit Summary** launches Android's built-in Print / Save as PDF dialog directly.
+- **Health Connect Timezone Offsets:** Included `startZoneOffset` and `endZoneOffset` in synced sleep sessions so late-day sessions map cleanly to the correct local calendar date.
+
+### Fixed
+- **Eliminated Post-Sync Blank Screen & Scroll Jump:** Replaced the post-sync `webView.reload()` call in `MainActivity.kt` with a silent in-place `window.onNativeSyncComplete()` refresh (`loadAll({ background: true })`), keeping your scroll position and current tab completely steady when background Health Connect syncs finish.
+
+---
+
 ## [Dashboard & Web Updates — Dec 30, 2026]
 *(Delivered automatically to all web & Android app users)*
 

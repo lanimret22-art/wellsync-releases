@@ -18,6 +18,9 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Read-Only Demo Profile for Testers:** Signed-in non-admin testers can now switch to the sample **Alex (Demo)** profile via the top-bar profile switcher to explore populated dashboards, charts, labs, medications, food logs, and the Doctor Visit Summary in a safe, read-only environment without affecting their own data.
 - **Server-Enforced Read-Only Protection:** Blocks edits, deletions, exports, and AI force-refreshes while exploring Demo mode, displays a clear **Read-Only Demo** banner with a one-click return button, and preserves full Demo management/reset controls for admins.
 
+### Improved
+- **Plain-Language Privacy & Security FAQ:** Rewrote the in-app **Privacy & Security** FAQ in everyday language covering strict cross-user/admin isolation, AI note-stripping & date-shifting, 30-day raw file cleanup, Active Sessions & Security Log, Android Biometric App Lock, ZIP export, and Permanent Account Deletion.
+
 ### Fixed
 - **Stronger AI Payload De-Identification (Note Stripping & Relative Date-Shifting):** Updated the outgoing AI anonymizer to exclude user-authored free-text `notes` and location/ZIP fields by default and shift exact calendar dates into relative offsets (`Today`, `Day -1`, `Day -14`, redacting DOB-era dates) before any prompt leaves the server — preserving full trend/interval accuracy while breaking timeline-linkage re-identification.
 - **Compact Mobile Top Bar (Moved Help into Gear Menu):** Moved the **Help & Guides** menu (**Getting Started**, **FAQ**, **Take Guided Tour**, **Privacy/Terms**) into a collapsible submenu inside the Settings (`⚙`) gear menu so `+ Food`, `+ Check-In`, `+ Incident`, Profile, Refresh, and Settings fit comfortably on small mobile screens.

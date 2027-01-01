@@ -27,6 +27,8 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 - **Server-Enforced Read-Only Protection:** Blocks edits, deletions, exports, and AI force-refreshes while exploring Demo mode, displays a clear **Read-Only Demo** banner with a one-click return button, and preserves full Demo management/reset controls for admins.
 
 ### Improved
+- **Vendor-Agnostic Device UI & Source Aliases:** Replaced single-brand UI labels, source dropdowns, Help-Me guides, empty states, guided tour copy, and privacy notice text with vendor-agnostic **Sleep / Bed Sensor** and **CPAP / Sleep Apnea** terminology while keeping full backwards compatibility for existing ingested records and adding `sleep_sensor` / `cpap` backend aliases.
+- **Multi-Vendor Device Setup Guides in FAQ:** Expanded **Apps, Devices & Syncing** in the in-app FAQ with setup and export instructions across wearables & smart rings (Samsung, Fitbit/Pixel Watch, Oura, Garmin, WHOOP, Ultrahuman, Apple Watch), smart beds & sleep sensors (Eight Sleep, Sleep Number, Withings, Sleeptracker-AI), CPAP platforms (ResMed myAir, Philips DreamMapper, Fisher & Paykel SleepStyle, OSCAR), and BP monitors, smart scales, and CGMs.
 - **Plain-Language Privacy & Security FAQ:** Rewrote the in-app **Privacy & Security** FAQ in everyday language covering strict cross-user/admin isolation, AI note-stripping & date-shifting, 30-day raw file cleanup, Active Sessions & Security Log, Android Biometric App Lock, ZIP export, and Permanent Account Deletion.
 
 ### Fixed

@@ -6,6 +6,18 @@ All notable changes to the **WellSync** Android companion app and web dashboard 
 
 ---
 
+## [Dashboard & Web Updates — Jan 02, 2027]
+*(Delivered automatically to all web & Android app users)*
+
+### Added
+- **Unified Journal Manual Entry Hub & Reordered Navigation:** Moved **Journal** 2nd (after Overview) and **Recommendations** 3rd, consolidated all manual entry widgets (Check-In, Feelings Diary, On-Demand Dose, Incident, Food, Meds/Protocol, Labs, Photos) onto **Journal** with a quick-jump bar and collapsible drawers, and refocused **Sleep**, **Vitals & Activity**, **Food & Diet**, **Meds & Supps**, and **Labs & Tests** on graphs, trends, and topic-specific observations & recommendations.
+- **On-Demand / Extra-Dose Medicine (`+ Dose`) & Compact Mobile Top Bar:** Added 2-tap rescue/extra-dose logging (`+ Dose` modal in the top bar, Journal card, Meds & Supps usage summary, Doctor Visit Summary, and ZIP export) and converted mobile top-bar quick-log shortcuts (`+ Food`, `+ Check-In`, `+ Dose`, `+ Incident`) to compact icons so all actions fit cleanly on small screens.
+- **Mental Health & Feelings Diary:** Added a low-friction diary on **Journal** with 1-tap mood, stressor, and coping tags, optional mental load slider, and optional private reflection notes (raw diary text stays private and is stripped from outbound cloud AI by default while structured tags tailor correlations and recommendations).
+- **Personalized FODMAP Trigger Breakdown, Avoidances & Minimizable Diet Sections:** Added individualized FODMAP subgroup & specific ingredient tolerance analysis (Fructans, Lactose, Excess Fructose, GOS, Polyols), a dedicated non-allergy **Avoidances** section (Alcohol, Caffeine, Added Sugar, Artificial Sweeteners, Spicy, Histamine, etc.), and collapsible diet profile cards (auto-minimized on mobile).
+- **Trigger Rule-Out Experiments & Mental Health Recommendations:** Expanded **Recommendations** with **How to Improve Results & Rule Out Triggers** (near-threshold exposure counts, overlapping FODMAP isolation steps, data gaps) and supportive, non-diagnostic **Mental Health & Stress Resilience** guidance.
+
+---
+
 ## [Dashboard & Web Updates — Dec 31, 2026]
 *(Delivered automatically to all web & Android app users)*
 
